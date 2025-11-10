@@ -1,4 +1,5 @@
-﻿using tyuiu.cources.programming.interfaces.Sprint4;
+﻿using System.Diagnostics.CodeAnalysis;
+using tyuiu.cources.programming.interfaces.Sprint4;
 namespace Tyuiu.PisarevMA.Sprint4.Task4.V9.Lib
 {
     public class DataService : ISprint4Task4V9
@@ -8,7 +9,7 @@ namespace Tyuiu.PisarevMA.Sprint4.Task4.V9.Lib
             int rows = matrix.GetUpperBound(0) + 1;
             int columns = matrix.Length / rows;
 
-            int count = 0;
+            int sum = 0;
 
             for (int i = 0; i < rows; i++)
             {
@@ -16,12 +17,12 @@ namespace Tyuiu.PisarevMA.Sprint4.Task4.V9.Lib
                 {
                     if (matrix[i, j] % 2 == 0)
                     {
-                        count++;
+                        sum += matrix[i, j];
                     }
                 }
             }
             
-            return count;
+            return sum;
         }
     }
 }

@@ -54,6 +54,6 @@ Console.WriteLine("* РЕЗУЛЬТАТ:                                        
 Console.WriteLine("***************************************************************************");
 
 int res = ds.Calculate(mtrx);
-Console.WriteLine("Количество чётных элементов в массиве = " + res);
+Console.WriteLine("Сумма чётных элементов в массиве = " + res);
 
 Console.ReadKey();
