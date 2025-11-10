@@ -9,13 +9,13 @@ namespace Tyuiu.PisarevMA.Sprint4.Task3.V30.Lib
             int rows = array.GetUpperBound(0) + 1;
             int columns = array.Length / rows;
 
-            int m = array[3, 0];
+            int m = array[2, 0];
 
             for (int j = 1; j < 5; j++)
             {
-                if (array[3, j] > m)
+                if (array[2, j] > m)
                 {
-                    m = array[3, j];
+                    m = array[2, j];
                 }
             }
 

@@ -44,6 +44,7 @@ Console.WriteLine("*************************************************************
 Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
 Console.WriteLine("***************************************************************************");
 
-Console.WriteLine("Максимальный элемент в третьей строке массива = " + ds.Calculate(mtrx));
+int res = ds.Calculate(mtrx);
+Console.WriteLine("Максимальный элемент в третьей строке массива = " + res);
 
 Console.ReadKey();
