@@ -14,6 +14,7 @@ namespace Tyuiu.PisarevMA.Sprint4.Task3.V30.Test
             int res = ds.Calculate(mas2);
             int wait = 6;
 
+
             Assert.AreEqual(wait, res);
         }
     }
